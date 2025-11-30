@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+vnstock3
+pandas
+pandas_ta
